@@ -1,0 +1,14 @@
+/* Murano - Nile at blue hour: midnight teal, blush flowers, warm lamp light */
+:root{--scheme:dark;--bg:#0b1a22;--bg2:#0f222c;--card:#142b37;--line:rgba(244,214,200,.1);--line2:rgba(244,214,200,.24);--tx:#fbf1ea;--tx2:#dccdc5;--mut:#a3aeb3;--acc:#f0b79a;--acc2:#f6c7ae;--accTx:#2a130a;--btn:#f3bfa4;--in:#0d1f29;--glow:rgba(240,183,154,.09);--disp:'Playfair Display',serif;--dispAr:'Reem Kufi',sans-serif;--dispW:500;--r:26px;--rb:999px;--bqShade:linear-gradient(0deg,rgba(8,20,28,.72),rgba(8,20,28,.3))}
+em{font-style:italic}html[lang=ar] em{font-style:normal}
+.hero.cine .hero-media:after{background:linear-gradient(180deg,rgba(8,20,28,.5),rgba(8,20,28,.15) 45%,#0b1a22)!important}
+.marquee{background:transparent}.mq div{font-family:var(--disp);font-style:italic;font-size:20px;text-transform:none;letter-spacing:0;color:var(--acc2)}html[lang=ar] .mq div{font-family:var(--dispAr);font-style:normal}
+.y-list .why-c h3{font-family:var(--dispAr);font-weight:500}html[lang=en] .y-list .why-c h3{font-family:var(--disp);font-size:26px}
+.mu-s{aspect-ratio:21/10;background:#0b1a22}.mu-f{position:absolute;inset:0;transition:opacity .35s}.mu-f img,.mu-f video{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.mu-s:after{content:"";position:absolute;inset:55% 0 0;z-index:3;background:linear-gradient(0deg,rgba(8,20,28,.85),transparent)}.mu-s .k-cap{z-index:4}.mu-s .k-cap b{font-size:clamp(22px,3vw,40px)}#muT{font:600 clamp(22px,3vw,38px)/1 var(--en)}
+.mu-r{display:flex;align-items:center;gap:16px;margin:16px 4px 24px;font-size:22px;color:var(--acc2)}
+.mu-r input{direction:ltr;appearance:none;-webkit-appearance:none;height:44px}.mu-r{direction:ltr}
+.mu-r input::-webkit-slider-runnable-track{height:8px;border-radius:9px;background:linear-gradient(90deg,#8ec5dd,#f6c07a 48%,#e3706b 62%,#1c2a55)}.mu-r input::-moz-range-track{height:8px;border-radius:9px;background:linear-gradient(90deg,#8ec5dd,#f6c07a 48%,#e3706b 62%,#1c2a55)}
+.mu-r input::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-12px;border-radius:50%;background:#fff3e2;box-shadow:0 0 0 6px rgba(255,220,170,.25),0 0 30px rgba(255,200,130,.8)}.mu-r input::-moz-range-thumb{width:32px;height:32px;border:0;border-radius:50%;background:#fff3e2;box-shadow:0 0 0 6px rgba(255,220,170,.25)}
+.mu-t{grid-template-columns:repeat(3,1fr)}
+@media (max-width:600px){.mu-s{aspect-ratio:4/5;margin:0 -18px;border-radius:0}}
